@@ -3,11 +3,11 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"banner_atlas_1", frames: [[1489,344,8,8],[725,302,258,232],[1515,492,27,24],[1058,518,7,7],[1372,520,18,5],[2027,47,18,18],[0,0,800,300],[2012,311,29,17],[1604,278,348,300],[2034,512,12,18],[1582,496,18,1],[0,302,445,296],[802,0,800,300],[2037,369,8,20],[1575,499,27,17],[2046,278,2,2],[2027,67,18,18],[2027,87,18,18],[985,302,125,137],[1072,503,24,16],[1541,344,29,29],[2046,282,2,2],[1585,437,17,18],[2027,107,18,18],[1112,302,161,80],[1267,395,4,8],[1572,344,29,29],[2046,286,2,2],[2027,127,18,18],[2027,147,18,18],[1275,302,143,51],[1587,406,15,17],[1401,369,29,29],[1038,503,32,13],[2027,167,18,18],[2027,187,18,18],[1420,302,162,40],[1582,468,20,26],[1432,369,29,29],[2046,290,2,2],[2027,207,18,18],[2027,227,18,18],[1275,369,124,10],[2027,0,18,24],[1463,369,29,29],[2047,0,1,1],[2027,247,18,18],[1584,302,18,18],[1501,344,38,36],[2006,369,29,29],[2046,294,2,2],[1584,322,18,18],[1985,380,18,18],[1410,493,28,19],[1541,375,29,29],[2047,3,1,1],[1098,503,18,18],[1118,503,18,18],[1267,384,6,9],[1572,375,29,29],[2046,298,2,2],[1298,519,15,14],[1138,503,18,18],[1539,518,27,10],[1954,380,29,29],[2047,6,1,1],[2027,267,18,9],[447,302,276,250],[1983,493,29,17],[1158,503,18,18],[1352,519,18,6],[1604,0,421,276],[1440,493,23,22],[1494,369,4,10],[2016,462,27,29],[2046,302,2,2],[2012,278,32,31],[1275,381,29,29],[2047,9,1,1],[1384,493,24,25],[1306,381,29,29],[2046,306,2,2],[1525,382,14,16],[1337,381,29,29],[2047,12,1,1],[1516,518,21,14],[1368,381,29,29],[1537,400,2,2],[1016,503,20,21],[1494,382,29,29],[1391,417,2,2],[1278,505,8,10],[1112,384,29,29],[1595,457,7,8],[1143,384,29,29],[1525,400,4,4],[1174,384,29,29],[2043,311,5,5],[1205,384,29,29],[1954,278,56,51],[2014,493,29,17],[1178,503,18,18],[1198,503,18,18],[1333,519,17,10],[2027,26,21,19],[1531,400,4,4],[1553,468,27,29],[2043,318,3,3],[1236,384,29,29],[1267,405,4,4],[1399,400,29,29],[1218,503,18,18],[1430,400,29,29],[1461,400,29,29],[1985,400,29,29],[2016,400,29,29],[1525,406,29,29],[1556,406,29,29],[1954,411,29,29],[1954,331,50,47],[1544,499,29,17],[1585,457,8,8],[1238,503,18,18],[1568,518,18,15],[1496,501,17,15],[985,472,27,29],[1267,412,29,29],[1298,412,29,29],[1329,412,29,29],[1360,412,29,29],[1492,413,29,29],[1112,415,29,29],[1143,415,29,29],[1174,415,29,29],[1205,415,29,29],[2006,331,40,36],[1291,500,29,17],[2043,323,3,3],[1450,517,8,18],[1954,504,18,18],[1587,425,15,10],[1014,472,27,29],[1236,415,29,29],[1391,431,29,29],[1422,431,29,29],[1453,431,29,29],[1985,431,29,29],[2016,431,29,29],[1523,437,29,29],[1554,437,29,29],[985,441,29,29],[1515,468,36,22],[1322,500,29,17],[1395,417,2,2],[1258,505,18,18],[1974,512,18,18],[2037,391,8,7],[1043,472,27,29],[1016,441,29,29],[1047,441,29,29],[1078,441,29,29],[1954,442,29,29],[1267,443,29,29],[1298,443,29,29],[1329,443,29,29],[1360,443,29,29],[1484,444,29,29],[1278,519,18,15],[1353,500,29,17],[1391,412,3,3],[1994,512,18,18],[2014,512,18,18],[1465,493,7,6],[1072,472,27,29],[1109,446,29,29],[1140,446,29,29],[1171,446,29,29],[1202,446,29,29],[1233,446,29,29],[1391,462,29,29],[1422,462,29,29],[1453,462,29,29],[1985,462,29,29],[1315,519,16,12],[1465,501,29,17],[1391,421,2,2],[1410,514,18,18],[1430,517,18,18],[1420,344,67,7],[1954,473,27,29],[1291,474,29,24],[1322,474,29,24],[1353,474,29,24],[1484,475,29,24],[1101,477,29,24],[1132,477,29,24],[1163,477,29,24],[1194,477,29,24],[1225,477,29,24],[1264,474,25,29],[985,503,29,17],[1395,421,2,2],[1038,518,18,18],[1496,518,18,18],[1275,355,224,12]]},
+		{name:"banner_atlas_1", frames: [[0,0,2048,2048]]},
 		{name:"banner_atlas_2", frames: [[0,0,2048,2048]]},
 		{name:"banner_atlas_3", frames: [[0,0,2048,2048]]},
 		{name:"banner_atlas_4", frames: [[0,0,2048,2048]]},
-		{name:"banner_atlas_5", frames: [[0,0,2048,2048]]}
+		{name:"banner_atlas_5", frames: [[1489,344,8,8],[725,302,258,232],[1515,492,27,24],[1058,518,7,7],[1372,520,18,5],[2027,47,18,18],[0,0,800,300],[2012,311,29,17],[1604,278,348,300],[2034,512,12,18],[1582,496,18,1],[0,302,445,296],[802,0,800,300],[2037,369,8,20],[1575,499,27,17],[2046,278,2,2],[2027,67,18,18],[2027,87,18,18],[985,302,125,137],[1072,503,24,16],[1541,344,29,29],[2046,282,2,2],[1585,437,17,18],[2027,107,18,18],[1112,302,161,80],[1267,395,4,8],[1572,344,29,29],[2046,286,2,2],[2027,127,18,18],[2027,147,18,18],[1275,302,143,51],[1587,406,15,17],[1401,369,29,29],[1038,503,32,13],[2027,167,18,18],[2027,187,18,18],[1420,302,162,40],[1582,468,20,26],[1432,369,29,29],[2046,290,2,2],[2027,207,18,18],[2027,227,18,18],[1275,369,124,10],[2027,0,18,24],[1463,369,29,29],[2047,0,1,1],[2027,247,18,18],[1584,302,18,18],[1501,344,38,36],[2006,369,29,29],[2046,294,2,2],[1584,322,18,18],[1985,380,18,18],[1410,493,28,19],[1541,375,29,29],[2047,3,1,1],[1098,503,18,18],[1118,503,18,18],[1267,384,6,9],[1572,375,29,29],[2046,298,2,2],[1298,519,15,14],[1138,503,18,18],[1539,518,27,10],[1954,380,29,29],[2047,6,1,1],[2027,267,18,9],[447,302,276,250],[1983,493,29,17],[1158,503,18,18],[1352,519,18,6],[1604,0,421,276],[1440,493,23,22],[1494,369,4,10],[2016,462,27,29],[2046,302,2,2],[2012,278,32,31],[1275,381,29,29],[2047,9,1,1],[1384,493,24,25],[1306,381,29,29],[2046,306,2,2],[1525,382,14,16],[1337,381,29,29],[2047,12,1,1],[1516,518,21,14],[1368,381,29,29],[1537,400,2,2],[1016,503,20,21],[1494,382,29,29],[1391,417,2,2],[1278,505,8,10],[1112,384,29,29],[1595,457,7,8],[1143,384,29,29],[1525,400,4,4],[1174,384,29,29],[2043,311,5,5],[1205,384,29,29],[1954,278,56,51],[2014,493,29,17],[1178,503,18,18],[1198,503,18,18],[1333,519,17,10],[2027,26,21,19],[1531,400,4,4],[1553,468,27,29],[2043,318,3,3],[1236,384,29,29],[1267,405,4,4],[1399,400,29,29],[1218,503,18,18],[1430,400,29,29],[1461,400,29,29],[1985,400,29,29],[2016,400,29,29],[1525,406,29,29],[1556,406,29,29],[1954,411,29,29],[1954,331,50,47],[1544,499,29,17],[1585,457,8,8],[1238,503,18,18],[1568,518,18,15],[1496,501,17,15],[985,472,27,29],[1267,412,29,29],[1298,412,29,29],[1329,412,29,29],[1360,412,29,29],[1492,413,29,29],[1112,415,29,29],[1143,415,29,29],[1174,415,29,29],[1205,415,29,29],[2006,331,40,36],[1291,500,29,17],[2043,323,3,3],[1450,517,8,18],[1954,504,18,18],[1587,425,15,10],[1014,472,27,29],[1236,415,29,29],[1391,431,29,29],[1422,431,29,29],[1453,431,29,29],[1985,431,29,29],[2016,431,29,29],[1523,437,29,29],[1554,437,29,29],[985,441,29,29],[1515,468,36,22],[1322,500,29,17],[1395,417,2,2],[1258,505,18,18],[1974,512,18,18],[2037,391,8,7],[1043,472,27,29],[1016,441,29,29],[1047,441,29,29],[1078,441,29,29],[1954,442,29,29],[1267,443,29,29],[1298,443,29,29],[1329,443,29,29],[1360,443,29,29],[1484,444,29,29],[1278,519,18,15],[1353,500,29,17],[1391,412,3,3],[1994,512,18,18],[2014,512,18,18],[1465,493,7,6],[1072,472,27,29],[1109,446,29,29],[1140,446,29,29],[1171,446,29,29],[1202,446,29,29],[1233,446,29,29],[1391,462,29,29],[1422,462,29,29],[1453,462,29,29],[1985,462,29,29],[1315,519,16,12],[1465,501,29,17],[1391,421,2,2],[1410,514,18,18],[1430,517,18,18],[1420,344,67,7],[1954,473,27,29],[1291,474,29,24],[1322,474,29,24],[1353,474,29,24],[1484,475,29,24],[1101,477,29,24],[1132,477,29,24],[1163,477,29,24],[1194,477,29,24],[1225,477,29,24],[1264,474,25,29],[985,503,29,17],[1395,421,2,2],[1038,518,18,18],[1496,518,18,18],[1275,355,224,12]]}
 ];
 
 
@@ -32,1449 +32,1449 @@ lib.ssMetadata = [
 
 
 (lib.Chocostrawberry = function() {
-	this.initialize(ss["banner_atlas_5"]);
+	this.initialize(ss["banner_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Gemini_Generated_Image_966499229457ca4a = function() {
-	this.initialize(ss["banner_atlas_4"]);
+	this.initialize(ss["banner_atlas_2"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_6 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_1_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_1_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_1_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_1_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_1_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_1_6 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_10 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_10_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_10_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(15);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_10_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(16);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_10_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(17);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_10_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(18);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_11 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(19);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_11_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(20);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_11_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(21);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_11_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(22);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_11_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(23);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_11_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(24);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_12 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(25);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_12_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(26);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_12_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(27);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_12_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(28);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_12_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(29);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_12_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(30);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_13 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(31);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_13_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(32);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_13_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(33);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_13_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(34);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_13_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(35);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_13_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(36);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_14 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(37);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_14_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(38);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_14_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(39);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_14_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(40);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_14_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(41);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_14_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(42);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_15 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(43);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_15_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(44);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_15_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(45);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_15_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(46);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_15_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(47);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_16 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(48);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_16_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(49);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_16_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(50);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_16_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(51);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_16_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(52);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_17 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(53);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_17_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(54);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_17_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(55);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_17_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(56);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_17_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(57);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_18 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(58);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_18_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(59);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_18_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(60);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_18_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(61);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_18_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(62);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_19 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(63);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_19_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(64);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_19_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(65);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_19_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(66);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_2_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(67);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_2_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(68);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_2_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(69);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_2_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(70);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_2_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(71);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_2_6 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(72);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_20 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(73);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_20_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(74);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_20_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(75);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_21 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(76);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_21_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(77);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_21_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(78);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_22 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(79);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_22_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(80);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_22_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(81);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_23 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(82);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_23_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(83);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_23_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(84);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_24 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(85);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_24_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(86);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_24_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(87);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_25 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(88);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_25_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(89);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_25_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(90);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_26 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(91);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_26_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(92);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_27 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(93);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_27_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(94);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_28 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(95);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_28_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(96);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_29 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(97);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_29_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(98);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_3_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(99);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_3_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(100);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_3_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(101);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_3_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(102);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_3_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(103);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_3_6 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(104);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_30 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(105);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_30_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(106);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_31 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(107);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_31_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(108);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_32 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(109);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_32_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(110);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_33 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(111);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_33_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(112);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_34 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(113);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_35 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(114);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_36 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(115);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_37 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(116);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_38 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(117);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_39 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(118);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_4_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(119);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_4_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(120);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_4_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(121);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_4_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(122);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_4_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(123);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_4_6 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(124);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_40 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(125);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_41 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(126);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_42 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(127);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_43 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(128);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_44 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(129);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_45 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(130);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_46 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(131);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_47 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(132);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_48 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(133);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_49 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(134);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_5_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(135);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_5_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(136);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_5_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(137);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_5_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(138);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_5_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(139);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_5_6 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(140);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_50 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(141);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_51 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(142);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_52 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(143);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_53 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(144);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_54 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(145);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_55 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(146);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_56 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(147);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_57 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(148);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_58 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(149);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_59 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(150);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_6_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(151);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_6_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(152);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_6_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(153);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_6_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(154);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_6_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(155);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_6_6 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(156);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_60 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(157);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_61 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(158);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_62 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(159);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_63 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(160);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_64 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(161);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_65 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(162);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_66 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(163);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_67 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(164);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_68 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(165);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_69 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(166);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_7 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(167);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_7_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(168);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_7_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(169);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_7_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(170);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_7_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(171);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_7_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(172);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_70 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(173);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_71 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(174);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_72 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(175);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_73 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(176);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_74 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(177);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_75 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(178);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_76 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(179);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_77 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(180);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_78 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(181);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_79 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(182);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_8 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(183);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_8_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(184);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_8_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(185);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_8_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(186);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_8_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(187);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_8_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(188);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_80 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(189);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_81 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(190);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_82 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(191);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_83 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(192);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_84 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(193);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_85 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(194);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_86 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(195);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_87 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(196);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_88 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(197);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_89 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(198);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_9 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(199);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_9_1 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(200);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_9_2 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(201);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_9_3 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(202);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_9_4 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(203);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Layer_9_5 = function() {
-	this.initialize(ss["banner_atlas_1"]);
+	this.initialize(ss["banner_atlas_5"]);
 	this.gotoAndStop(204);
 }).prototype = p = new cjs.Sprite();
 
@@ -1488,7 +1488,7 @@ lib.ssMetadata = [
 
 
 (lib.raspberrywithblueberry = function() {
-	this.initialize(ss["banner_atlas_2"]);
+	this.initialize(ss["banner_atlas_4"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 // helper functions:
@@ -1728,7 +1728,7 @@ p.nominalBounds = new cjs.Rectangle(-81.9,-81.9,163.8,163.8);
 
 
 // stage content:
-(lib.banner = function(mode,startPosition,loop,reversed) {
+(lib.Wafflela_Banner_HTML5Canvas = function(mode,startPosition,loop,reversed) {
 if (loop == null) { loop = true; }
 if (reversed == null) { reversed = false; }
 	var props = new Object();
@@ -1742,20 +1742,12 @@ if (reversed == null) { reversed = false; }
 	this.actionFrames = [0];
 	// timeline functions:
 	this.frame_0 = function() {
-		function overButton(e) {
-		    var r = canvas.getBoundingClientRect();
-		    var x = (e.clientX - r.left) / r.width * 800;   // stage width
-		    var y = (e.clientY - r.top) / r.height * 300;   // stage height
-		    return x >= 74 && x <= 237 && y >= 231 && y <= 271;
+		this.orderBtn.removeAllEventListeners("click");
+		this.orderBtn.addEventListener("click", handleWebClick);
+		
+		function handleWebClick() {
+		    window.open("../order.html", "_top");
 		}
-		
-		canvas.onmousemove = function (e) {
-		    canvas.style.cursor = overButton(e) ? "pointer" : "default";
-		};
-		
-		canvas.onclick = function (e) {
-		    if (overButton(e)) window.open("../order.html", "_top");
-		};
 	}
 
 	// actions tween:
@@ -1812,15 +1804,17 @@ if (reversed == null) { reversed = false; }
 	// Quote
 	this.instance_5 = new lib.Quote("synched",0);
 	this.instance_5.setTransform(221.5,89.5,1,1,0,0,0,141.5,79.5);
+	this.instance_5.alpha = 0;
 	this.instance_5._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(29).to({_off:false},0).to({y:139.5},60,cjs.Ease.quartOut).wait(201));
+	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(29).to({_off:false},0).to({y:139.5,alpha:1},60,cjs.Ease.quartOut).wait(201));
 
 	// Wafflella
 	this.instance_6 = new lib.Wafflella("synched",0);
 	this.instance_6.setTransform(124,-5,1,1,0,0,0,46,11);
+	this.instance_6.alpha = 0;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_6).to({y:35},29,cjs.Ease.quartOut).wait(261));
+	this.timeline.addTween(cjs.Tween.get(this.instance_6).to({y:35,alpha:1},29,cjs.Ease.quartOut).wait(261));
 
 	// Background
 	this.instance_7 = new lib.Layer();
